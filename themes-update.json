@@ -81,8 +81,8 @@
       "changelog": "-Added modular script loading;-Deferred jQuery loading;-Added attributes for deferred image loading"
     },
     "myccc-theme": {
-      "new_version": "21.2.0.24",
-      "changelog": "-Added fix to News page and Brand page;-Added modular style loading;-Added modular script loading<br/>"
+      "new_version": "21.2.0.25",
+      "changelog": "-Added edits to the archived news page and added it to the automatic export in Simply Static;-Removed the old Markdown block since its functionality has been fully migrated to the plugin"
     },
     "real-estate": {
       "new_version": "0.0.15",
