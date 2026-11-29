@@ -93,8 +93,8 @@
       "changelog": "-Added edits to the archived news page and added it to the automatic export in Simply Static;-Removed the old Markdown block since its functionality has been fully migrated to the plugin"
     },
     "unibet": {
-      "new_version": "23.0.0.3",
-      "changelog": "-Add updated pagination to the News shortcode and update styles for the News shortcode.<br/>"
+      "new_version": "23.0.0.4",
+      "changelog": "-Added edits to the archived news page and added it to the automatic export in Simply Static;-Removed the old Markdown block since its functionality has been fully migrated to the plugin"
     },
     "my-kindergarten": {
       "new_version": "0.0.4",
