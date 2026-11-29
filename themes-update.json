@@ -89,8 +89,8 @@
       "changelog": "-Added modular style loading;-Added modular script loading"
     },
     "mobile-app": {
-      "new_version": "22.0.0.17",
-      "changelog": "-Added fix to News page and Brand page;-Added modular style loading;-Added modular script loading<br/>"
+      "new_version": "22.0.0.19",
+      "changelog": "-Added edits to the archived news page and added it to the automatic export in Simply Static;-Removed the old Markdown block since its functionality has been fully migrated to the plugin"
     },
     "unibet": {
       "new_version": "23.0.0.3",
