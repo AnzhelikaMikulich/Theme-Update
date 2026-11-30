@@ -65,8 +65,8 @@
       "changelog": "-Added fix to News page and Brand page;-Added modular style loading"
     },
     "leon-landing-1": {
-      "new_version": "8.17.0.13",
-      "changelog": "-Added a block multiplier of 4 to the AMP version.;-Added a flex container for news content (shuffle works only with flex).<br/>"
+      "new_version": "8.17.0.14",
+      "changelog": "-Added edits to the archived news page and added it to the automatic export in Simply Static;-Removed the old Markdown block since its functionality has been fully migrated to the plugin"
     },
     "leon-landing-2": {
       "new_version": "9.10.0.13",
