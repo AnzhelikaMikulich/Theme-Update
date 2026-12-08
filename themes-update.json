@@ -61,8 +61,8 @@
       "changelog": "-Removed the old Markdown block since its functionality has been fully migrated to the plugin"
     },
     "slot-rip": {
-      "new_version": "5.10.0.13",
-      "changelog": "-Added fix to News page and Brand page;-Added modular style loading"
+      "new_version": "5.10.0.14",
+      "changelog": "-Removed the old Markdown block since its functionality has been fully migrated to the plugin"
     },
     "leon-landing-1": {
       "new_version": "8.17.0.14",
