@@ -53,8 +53,8 @@
       "changelog": "-Removed the old Markdown block since its functionality has been fully migrated to the plugin"
     },
     "mercury-ireland": {
-      "new_version": "17.12.0.12",
-      "changelog": "-General revisions to the theme, updates"
+      "new_version": "17.12.0.13",
+      "changelog": "-Removed the old Markdown block since its functionality has been fully migrated to the plugin"
     },
     "screen-rip": {
       "new_version": "7.10.0.17",
