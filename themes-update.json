@@ -97,8 +97,8 @@
       "changelog": "-Added edits to the archived news page and added it to the automatic export in Simply Static;-Removed the old Markdown block since its functionality has been fully migrated to the plugin"
     },
     "my-kindergarten": {
-      "new_version": "0.0.4",
-      "changelog": "-theme release"
+      "new_version": "0.0.6",
+      "changelog": "-Removed the old Markdown block since its functionality has been fully migrated to the plugin"
     },
     "leon-landing-4": {
       "new_version": "24.0.0.15",
