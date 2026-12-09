@@ -9,8 +9,8 @@
       "changelog": "-Renaming theme (the theme is named  the same as the archive containing it);- Added code to prevent the plugin Rank Math SEO from indexing pagination (pages with .../page/...);-Added the ability to select a 404 page template for the page in the admin panel;-Creating a default 404 page template in the admin panel<br/>"
     },
     "sportwetten-theme": {
-      "new_version": "16.2.1.7",
-      "changelog": " -fix composer upload"
+      "new_version": "16.2.1.9",
+      "changelog": "-Removed the old Markdown block since its functionality has been fully migrated to the plugin"
     },
     "gamemania": {
       "new_version": "18.6.0.11",
