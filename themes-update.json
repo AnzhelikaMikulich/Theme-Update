@@ -85,8 +85,8 @@
       "changelog": "-Added edits to the archived news page and added it to the automatic export in Simply Static;-Removed the old Markdown block since its functionality has been fully migrated to the plugin"
     },
     "real-estate": {
-      "new_version": "0.0.15",
-      "changelog": "-Added modular style loading;-Added modular script loading"
+      "new_version": "0.0.16",
+      "changelog": "-Removed the old Markdown block since its functionality has been fully migrated to the plugin"
     },
     "mobile-app": {
       "new_version": "22.0.0.19",
