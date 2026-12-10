@@ -73,8 +73,8 @@
       "changelog": "-Removed the old Markdown block since its functionality has been fully migrated to the plugin"
     },
     "leon-landing-3": {
-      "new_version": "10.1.0.22",
-      "changelog": "-Removed the old Markdown block since its functionality has been fully migrated to the plugin"
+      "new_version": "10.1.0.23",
+      "changelog": "  -Removed the old Markdown block since;-Fixed the styles for the updated language switcher from the TranslatePress plugin"
     },
     "leonbet": {
       "new_version": "20.1.1.20",
