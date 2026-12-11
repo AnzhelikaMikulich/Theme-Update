@@ -101,8 +101,8 @@
       "changelog": "-Removed the old Markdown block since its functionality has been fully migrated to the plugin"
     },
     "leon-landing-4": {
-      "new_version": "24.0.0.15",
-      "changelog": "Added brand pages for choosing to make them the main page"
+      "new_version": "24.0.0.16",
+      "changelog": "-Carbon Fields has been updated within the theme to ensure that fields in custom Gutenberg blocks function correctly.;-Added priority for a custom logo over the feature image in brand and game post types"
     },
     "ice-casino": {
       "new_version": "25.0.0.1",
