@@ -33,7 +33,7 @@
       "changelog": "-Removed the old Markdown block since its functionality has been fully migrated to the plugin"
     },
     "rewiew-theme": {
-      "new_version": "6.13.1.19",
+      "new_version": "6.13.1.20",
       "changelog": "-AMP pages: canonical points to the normal page ;Image-only links in content: &amp;nbsp; is not text; JS fallback adds aria-label "
     },
     "twin-casino-2": {
