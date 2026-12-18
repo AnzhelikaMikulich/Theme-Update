@@ -34,7 +34,7 @@
     },
     "rewiew-theme": {
       "new_version": "6.13.1.19",
-      "changelog": "-Added edits to the archived news page and added it to the automatic export in Simply Static;-Removed the old Markdown block since its functionality has been fully migrated to the plugin"
+      "changelog": "-AMP pages: canonical points to the normal page ;Image-only links in content: &amp;nbsp; is not text; JS fallback adds aria-label "
     },
     "twin-casino-2": {
       "new_version": "4.7.0.19",
