@@ -1,7 +1,7 @@
 {
   "themes": {
     "gamblers-theme": {
-      "new_version": "11.3.1.30",
+      "new_version": "11.3.1.31",
       "changelog": "-Added edits to the archived news page and added it to the automatic export in Simply Static;-Removed the old Markdown block since its functionality has been fully migrated to the plugin"
     },
     "demo-games": {
@@ -81,7 +81,7 @@
       "changelog": "-Added edits to the archived news page and added it to the automatic export in Simply Static;-Removed the old Markdown block since its functionality has been fully migrated to the plugin, added taxonomy for categories"
     },
     "myccc-theme": {
-      "new_version": "21.2.0.27",
+      "new_version": "21.2.0.28",
       "changelog": "-Added edits to the archived news page and added it to the automatic export in Simply Static;-Removed the old Markdown block since its functionality has been fully migrated to the plugin"
     },
     "real-estate": {
@@ -89,7 +89,7 @@
       "changelog": "-Removed the old Markdown block since its functionality has been fully migrated to the plugin"
     },
     "mobile-app": {
-      "new_version": "22.0.0.19",
+      "new_version": "22.0.0.20",
       "changelog": "-Added edits to the archived news page and added it to the automatic export in Simply Static;-Removed the old Markdown block since its functionality has been fully migrated to the plugin"
     },
     "unibet": {
