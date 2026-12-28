@@ -105,8 +105,8 @@
       "changelog": "-Carbon Fields has been updated within the theme to ensure that fields in custom Gutenberg blocks function correctly.;-Added priority for a custom logo over the feature image in brand and game post types"
     },
     "ice-review": {
-      "new_version": "25.0.0.1",
-      "changelog": "-theme release"
+      "new_version": "25.0.0.2",
+      "changelog": "-Add new features to the theme"
     },
     "akurai-ole": {
       "new_version": "27.0.0.2",
